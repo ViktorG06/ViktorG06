@@ -12,11 +12,11 @@
 
 ## 🖥️ Languages:
  Proficient in: 
- - C/C++
  - Python
  - Lua
 
  Familiar with:
+ - C/C++
  - Java
  - HTML
  - CSS
